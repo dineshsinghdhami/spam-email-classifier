@@ -1,28 +1,34 @@
-# Spam Email Classifier
+# # Spam Email Classifier
 
 A beginner-friendly machine learning project that detects whether a message is Spam or Not Spam (Ham) using Natural Language Processing (NLP) and the Multinomial Naive Bayes algorithm.
 
-# Project Background
+---
 
-This project was developed by Dinesh Singh Dhami to learn the fundamentals of machine learning and natural language processing.
+## # Project Background
+
+This project was built as part of my machine learning learning journey to understand the fundamentals of Natural Language Processing (NLP), text preprocessing, feature extraction using TF-IDF, and spam classification with the Multinomial Naive Bayes algorithm.
 
 The project covers:
 
-- Text preprocessing
-- Feature extraction using TF-IDF
-- Model training and evaluation
-- Real-world text classification
+* Text preprocessing
+* Feature extraction using TF-IDF
+* Model training and evaluation
+* Real-world text classification
 
-# Project Features
+---
 
-Classifies messages as Spam or Not Spam
-Text preprocessing with lowercasing and symbol removal
-TF-IDF feature extraction
-Multinomial Naive Bayes classifier
-High accuracy of approximately 95%+
-Supports custom message testing
+## # Project Features
 
-# Project Structure
+* Classifies messages as Spam or Not Spam
+* Text preprocessing with lowercasing and symbol removal
+* TF-IDF feature extraction
+* Multinomial Naive Bayes classifier
+* High accuracy of approximately 95%+
+* Supports custom message testing
+
+---
+
+## # Project Structure
 
 ```text
 spam-email-classifier/
@@ -32,7 +38,9 @@ spam-email-classifier/
 └── README.md
 ```
 
-# Project Workflow
+---
+
+## # Project Workflow
 
 1. Load the dataset
 2. Clean the text data
@@ -43,23 +51,19 @@ spam-email-classifier/
 7. Evaluate model accuracy
 8. Test custom messages
 
-# Model Used
+---
 
-Multinomial Naive Bayes
+## # Technologies Used
 
-Why this model?
+* Python
+* Scikit-learn
+* Pandas
+* NumPy
+* Jupyter Notebook
 
-- Fast and efficient
-- Performs well for text classification
-- Beginner-friendly machine learning algorithm
+---
 
-# Results
-
-Accuracy achieved: Approximately 95%+
-
-Successfully classifies spam and non-spam messages.
-
-# Example
+## # Example
 
 Input
 
@@ -73,71 +77,27 @@ Output
 Spam
 ```
 
-# Technologies Used
+---
 
-Python
-Scikit-learn
-Pandas
-NumPy
-Jupyter Notebook
+## # Results
 
-# Installation
+Accuracy achieved: Approximately 95%+
 
-1. Clone the repository
+Successfully classifies spam and non-spam messages.
 
-```bash
-git clone <your-repository-link>
-```
+---
 
-2. Open the project folder
+##  License
 
-```bash
-cd spam-email-classifier
-```
+- This projects is free to use for personal and educational purposes.  
 
-3. Install the required packages
+---
 
-```bash
-pip install pandas scikit-learn numpy
-```
+## # Author
 
-4. Start Jupyter Notebook
+**Dinesh Singh Dhami**
 
-```bash
-jupyter notebook
-```
+- Website: https://dineshsinghdhami.com.np
+- GitHub: https://github.com/dineshsinghdhami
+- Email: dineshdhamidn@gmail.com
 
-5. Open `spam_classifier.ipynb` and run all cells.
-
-# Common Issues
-
-File not found
-
-- Ensure the dataset is in the correct folder.
-
-Encoding error
-
-- Load the dataset using:
-
-```python
-encoding='latin-1'
-```
-
-Module not found
-
-- Install the required libraries using pip.
-
-
-# Contributing
-
-Contributions are welcome for learning purposes.
-
-# Author
-
-Created by Dinesh Singh Dhami.
-
-GitHub:
-https://github.com/dineshsinghdhami
-
-Email:
-dineshdhamidn@gmail.com
