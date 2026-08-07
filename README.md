@@ -1,56 +1,30 @@
-# 📧 Spam Email Classifier
+# Spam Email Classifier
 
-The **Spam Email Classifier** is a machine learning project that detects whether a message is **Spam or Not Spam (Ham)**.
+A beginner-friendly machine learning project that detects whether a message is Spam or Not Spam (Ham) using Natural Language Processing (NLP) and the Multinomial Naive Bayes algorithm.
 
-It uses Natural Language Processing (NLP) techniques and a Naive Bayes algorithm to classify text messages with high accuracy.
+# Project Background
 
----
+This project was developed by Dinesh Singh Dhami to learn the fundamentals of machine learning and natural language processing.
 
-## 🎯 Project Background
+The project covers:
 
-This project was developed by **Dinesh Singh Dhami** as a beginner-friendly machine learning application to understand:
+- Text preprocessing
+- Feature extraction using TF-IDF
+- Model training and evaluation
+- Real-world text classification
 
-* Text preprocessing
-* Feature extraction (TF-IDF)
-* Model training & evaluation
-* Real-world NLP applications
+# Project Features
 
-It serves as a foundational project for learning machine learning concepts and building intelligent text-based systems.
+Classifies messages as Spam or Not Spam
+Text preprocessing with lowercasing and symbol removal
+TF-IDF feature extraction
+Multinomial Naive Bayes classifier
+High accuracy of approximately 95%+
+Supports custom message testing
 
----
+# Project Structure
 
-## 🚀 Key Features
-
-* 📩 Classifies messages as Spam or Not Spam
-* 🧹 Text preprocessing (lowercasing, symbol removal)
-* 🔢 Feature extraction using TF-IDF
-* 🤖 Machine learning model (Naive Bayes)
-* 📊 High accuracy (~95%+)
-* 🧪 Custom message testing
-
----
-
-## 🧪 Tech Stack
-
-**Backend / ML:**
-
-* Python
-* Scikit-learn
-
-**Development Environment:**
-
-* Jupyter Notebook
-
-**Libraries Used:**
-
-* Pandas
-* NumPy
-
----
-
-## 📁 Project Structure
-
-```id="4b9p3y"
+```text
 spam-email-classifier/
 ├── spam_classifier.ipynb
 ├── spam.csv
@@ -58,113 +32,112 @@ spam-email-classifier/
 └── README.md
 ```
 
----
+# Project Workflow
 
-## 🔄 Project Workflow
-
-1. Load dataset
-2. Clean text data
-3. Convert labels (Spam / Ham → 1 / 0)
+1. Load the dataset
+2. Clean the text data
+3. Convert labels (Spam/Ham → 1/0)
 4. Apply TF-IDF vectorization
-5. Split dataset (train/test)
-6. Train Naive Bayes model
-7. Evaluate accuracy
-8. Test custom inputs
+5. Split the dataset into training and testing sets
+6. Train the Multinomial Naive Bayes model
+7. Evaluate model accuracy
+8. Test custom messages
 
----
+# Model Used
 
-## 🤖 Model Used
-
-**Multinomial Naive Bayes**
+Multinomial Naive Bayes
 
 Why this model?
 
-* Fast and efficient
-* Performs well on text classification
-* Suitable for beginner-level projects
+- Fast and efficient
+- Performs well for text classification
+- Beginner-friendly machine learning algorithm
 
----
+# Results
 
-## 📊 Results
+Accuracy achieved: Approximately 95%+
 
-* Achieved accuracy: **~95%+**
-* Successfully classifies spam and non-spam messages
+Successfully classifies spam and non-spam messages.
 
----
+# Example
 
-## 🧪 Example
+Input
 
-**Input:**
-
-```id="k6n3p8"
-"Congratulations! You won a free prize"
+```text
+Congratulations! You won a free prize
 ```
 
-**Output:**
+Output
 
-```id="n8v1s2"
+```text
 Spam
 ```
 
----
+# Technologies Used
 
-## ▶️ How to Run the Project
+Python
+Scikit-learn
+Pandas
+NumPy
+Jupyter Notebook
+
+# Installation
 
 1. Clone the repository
 
-```id="w4z9k1"
-git clone <your-repo-link>
+```bash
+git clone <your-repository-link>
 ```
 
-2. Install dependencies
+2. Open the project folder
 
-```id="x2o8l6"
-pip install pandas scikit-learn
+```bash
+cd spam-email-classifier
 ```
 
-3. Run Jupyter Notebook
+3. Install the required packages
 
-```id="r7m1q3"
+```bash
+pip install pandas scikit-learn numpy
+```
+
+4. Start Jupyter Notebook
+
+```bash
 jupyter notebook
 ```
 
-4. Open the notebook and run all cells
+5. Open `spam_classifier.ipynb` and run all cells.
 
----
+# Common Issues
 
-## ⚠️ Common Issues
+File not found
 
-* File not found → Ensure dataset is in correct location
-* Encoding error → Use `encoding='latin-1'`
-* Module not found → Install required libraries
+- Ensure the dataset is in the correct folder.
 
----
+Encoding error
 
-## 🚀 Future Improvements
+- Load the dataset using:
 
-* Use Logistic Regression / Deep Learning
-* Add stopword removal
-* Deploy using Flask
-* Build a web interface
+```python
+encoding='latin-1'
+```
 
----
+Module not found
 
-## 🤝 Contributions
+- Install the required libraries using pip.
+
+
+# Contributing
 
 Contributions are welcome for learning purposes.
 
----
+# Author
 
-## 👨‍💻 Author Information
+Created by Dinesh Singh Dhami.
 
-**Name:** Dinesh Singh Dhami
+GitHub:
+https://github.com/dineshsinghdhami
 
-**GitHub:** https://github.com/dineshsinghdhami
-
-**Email:** [dineshdhamidn@gmail.com](mailto:dineshdhamidn@gmail.com)
-
----
-
-## ⭐ Support
-
-If you like this project, give it a star and share!
+Email:
+dineshdhamidn@gmail.com
